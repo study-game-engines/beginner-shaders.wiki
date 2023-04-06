@@ -1,4 +1,4 @@
-There are probably still people who want to run this project on Windows. So I tell you how I tried. It works in VS2022 (msvc v143), so it works in most cases
+It works in VS2022
 
 1. Clone this project and install Panda3D(1.10.9) `git clone https://github.com/lettier/3d-game-shaders-for-beginners.git`
 2. Open the visual studio
