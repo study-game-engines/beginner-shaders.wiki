@@ -1,6 +1,6 @@
-It works in Visual Studio 2022
+0. Install Panda3D `1.10.9-x64` to `C:\Panda3D-1.10.9-x64`
 
-1. Clone this project `git clone https://github.com/lettier/3d-game-shaders-for-beginners.git` and install Panda3D `1.10.9-x64`
+1. Clone this project `git clone https://github.com/lettier/3d-game-shaders-for-beginners.git` and 
 
 2. Open the Visual Studio 2022
 
